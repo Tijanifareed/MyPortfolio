@@ -12,49 +12,130 @@ import project11 from "../assets/projects/project-11.jpg"
 
 
 
-export const HERO_CONTENT = `Full-stack engineer who turns ideas into real-world products across fintech, e-commerce, logistics, mobile, and AI. I specialize in backend engineering with Python and Java, frontend with React and TypeScript, and cross-platform mobile with Flutter. 18, based in Lagos, open to remote roles and relocation worldwide. I've worked in teams, led sprints, and built entire platforms solo from zero to live users, from an AI career platform to an e-commerce store to an AI-driven crypto trading bot. Beyond just calling an API, I've built production AI systems that orchestrate multiple LLMs (Claude, GPT, Gemini) for real reasoning tasks, from resume and job-fit analysis to sentiment scoring across live news for trading signals. Most recently shipped HireJourney, an AI career platform with 40+ APIs, LLM integrations, a Chrome extension, and dual payment infrastructure serving Nigeria and the world. I write clean APIs, ship fast, and take full ownership of whatever I touch.`;
-export const ABOUT_TEXT = `I started writing code at 15, freelancing for clients in the UK before most people my age had their first job. Since then I've built fintech backends, Flutter mobile apps, booking platforms, logistics APIs, and e-commerce platforms across teams and independently.
-Most recently I built HireJourney solo from scratch. FastAPI backend, React and TypeScript frontend, OpenRouter LLM integrations, Redis caching, Chrome extension, and dual payment infrastructure with automatic IP-based routing. Live users, real product. Alongside it, I've built an AI-driven crypto trading bot that pulls live market data and news to generate real trading signals, and a full-stack e-commerce platform with its own admin dashboard.
-I've worked in agile teams, shipped under pressure, and taken ownership of features end to end. Whether I'm collaborating or building independently, I show up the same way focused on outcomes, not just tasks.`;
+export const HERO_CONTENT = `Full-Stack Engineer who turns ideas into production products across fintech, e-commerce, logistics, mobile, and AI. I work across backend, frontend, and cross-platform mobile, with a strong focus on building reliable APIs, AI-powered features, and end-to-end products. I’ve worked in teams, led sprints, and built products from zero to live users, including HireJourney, an AI career platform with 40+ APIs, LLM integrations, a Chrome extension, and dual payment infrastructure. I also build AI agents and production AI systems that orchestrate multiple LLMs such as Claude, GPT, and Gemini for real-world tasks including resume analysis, job-fit evaluation, and trading-signal analysis. I use AI throughout my development workflow to research, implement, debug, and iterate faster while still understanding, testing, and taking ownership of what I ship. 18, based in Lagos, and open to remote roles and relocation worldwide.`;
+export const ABOUT_TEXT = `I started writing code at 15 and began freelancing for clients in the UK before I had my first formal engineering role. Since then, I’ve worked across fintech, healthcare, e-commerce, logistics, mobile, and AI, building both as part of teams and independently.
+
+The project I’m most proud of is HireJourney, an AI career platform I built and operate from scratch. I own the entire product as a solo engineer, from the React frontend and 40+ production APIs to the AI systems, payments, Chrome extension, and infrastructure. It has processed 1,000+ resumes and generated 1,500+ ATS reports. I also built Aria, a personalized AI career agent that combines a user’s resume, job-fit results, interview history, applications, and ongoing activity to provide guidance that becomes more relevant over time. Beyond the core platform, I built a Chrome extension that connects job listings from 5+ job boards to the analysis workflow and dual payment infrastructure for local and international users.
+
+I’ve also built AI agents, mobile applications, e-commerce platforms, and backend systems for real-world use cases. I use AI throughout my development workflow to research, implement, debug, and iterate faster while still understanding, testing, and taking ownership of what I ship. Whether I’m working in a team or building independently, I care about taking an idea all the way to something real that people can use.
+`;
 export const EXPERIENCES = [
   {
-year: "Oct 2025 - Present",
-role: "Full-Stack Engineer & Founder",
-company: "HireJourney",
-description: `Built and shipped a full-stack AI career platform entirely solo from zero to live users. Designed and developed 40+ RESTful APIs with FastAPI covering auth, resume analysis, job tracking, cover letter generation, and interview simulation. Integrated OpenRouter for real-time LLM features including job fit scoring, ATS analysis, and dynamic interview question generation tailored to specific job descriptions. Built a voice-driven Interview Simulator using the Web Speech API with zero third-party cost. Shipped a Chrome Extension that pulls job descriptions from job boards and triggers AI analysis in one click. Implemented dual payment infrastructure with Paystack and Lemon Squeezy with automatic IP-based routing for Nigerian and international users. Deployed backend on Fly.io and frontend on Vercel with full CI/CD pipeline.`,
-technologies: ["FastAPI", "React", "TypeScript", "PostgreSQL", "Redis", "OpenRouter", "Chrome Extension", "Paystack", "Lemon Squeezy", "Fly.io", "Vercel"],
-},
+    year: "August 2026 - Present",
+    role: "Software Engineer",
+    company: "Semicolon Labs",
+    description: `Contributing to 3 production products, building and improving responsive Next.js interfaces within a shared pnpm monorepo. Translating Figma designs into production-ready React/Next.js components, integrating REST APIs, and working across multiple applications while maintaining existing functionality. Picked up new codebases and started contributing through GitHub pull requests and code reviews the same day I was given repository access.`,
+    technologies: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "TailwindCSS",
+      "pnpm",
+      "REST APIs",
+      "GitHub",
+      "Figma",
+    ],
+  },
+
   {
-    year: "May 2025",
+    year: "October 2025 - Present",
+    role: "Founder & Solo Engineer",
+    company: "HireJourney",
+    description: `Built and operate an AI career platform from scratch, designing and shipping 40+ REST APIs with FastAPI, PostgreSQL, and Redis alongside the React frontend and Chrome extension. Architected Aria, a personalized AI career agent that combines resumes, job-fit analyses, interview history, applications, and career activity to provide personalized guidance over time. Built asynchronous LLM workflows with OpenRouter and multi-model routing, production authentication, dual payment infrastructure with Paystack and Lemon Squeezy, and a Chrome extension that connects job listings from 5+ job boards to the platform's AI analysis workflow. Deployed and maintained production services with Docker, Fly.io, Vercel, Cloudflare, and automated CI/CD.`,
+    technologies: [
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Redis",
+      "OpenRouter",
+      "AI Agents",
+      "LLM Orchestration",
+      "Chrome Extension",
+      "Paystack",
+      "Lemon Squeezy",
+      "Docker",
+      "Fly.io",
+      "Vercel",
+      "Cloudflare",
+      "CI/CD",
+    ],
+  },
+
+  {
+    year: "May 2025 - June 2025",
     role: "Backend Developer",
-    company: " Meerge Africa",
-    description: `Lead backend engineer driving the design and implementation of a startup Logistics Plaform.`,
-    technologies: ["Python", "Django", "Agile Methodology", "Version Control"],
+    company: "Meerge Africa",
+    description: `Built and maintained 25+ REST APIs supporting logistics, orders, payments, and KYC workflows. Integrated Paystack with custom payment-failure handling and failover logic, reduced database query latency by 30% through indexing and Redis caching, and implemented email and SMS OTP authentication flows. Wrote Pytest and Postman tests and contributed to CI/CD workflows.`,
+    technologies: [
+      "Python",
+      "FastAPI",
+      "Django",
+      "PostgreSQL",
+      "Redis",
+      "Paystack",
+      "KYC",
+      "REST APIs",
+      "Pytest",
+      "Postman",
+      "CI/CD",
+    ],
   },
 
   {
     year: "February 2025 - April 2025",
     role: "Mobile Developer",
-    company: " 3ribe",
-    description: `At 3ribe, I gained hands-on experience in mobile development by working on a Flutter-based application, improving UI responsiveness and optimizing the user experience.`,
-    technologies: ["Flutter", "Firebase", "Agile Methodology", "Version Control"],
+    company: "3ribe",
+    description: `Gained hands-on mobile development experience working on a Flutter-based application, building and improving mobile interfaces, integrating application functionality, and improving UI responsiveness and the overall user experience.`,
+    technologies: [
+      "Flutter",
+      "Dart",
+      "Firebase",
+      "Riverpod",
+      "Dio",
+      "Agile Methodology",
+      "Git",
+    ],
   },
-  {
-    year: "Feb 2024 - Feb 2025",
-    role: "Software Engineer",
-    company: " Semicolon Africa",
-    description: `Built scalable backend systems and APIs that powered fast, reliable web and mobile apps. Focused on clean code, performance, and ease of maintenance to improve both user experience and developer workflow. Worked closely with cross-functional teams to deliver features that scaled smoothly and were easy to support.`,
-    technologies: ["Full-Stack Development","Databases", "Agile Methodology", "Version Control", "Design-Thinking", "Critical-Thinking",],
-  },
-  {
-    year:"January 2023 – Present",
-    role: "Software Engineer",
-    company: " Independent Contracts",
-    description:`Delivered end-to-end software solutions for international clients across lifestyle, e-commerce, and personal branding sectors, focusing on scalability, usability, and performance. Built core screens and features for a Flutter-based fintech loan app under NDA, integrating Smile ID for KYC and Paystack for in-app repayments, and connecting the full loan flow to backend APIs. Built the frontend for a Flutter-based healthcare mobile app under NDA, translating Figma designs into a fully responsive UI.`,
-    technologies: ["Full-stack Development", "React", "TailwindCSS", "HTML", "CSS", "Flutter", "Smile-ID", "Paystack"]
-  }
 
+  {
+    year: "February 2024 - February 2025",
+    role: "Software Engineering Fellow",
+    company: "Semicolon Africa",
+    description: `Built backend systems and REST APIs for 4+ web and mobile applications as part of a cohort-based software engineering fellowship. Designed backend architectures, led sprint planning and code reviews, mentored students from junior cohorts on backend fundamentals and coding practices, and implemented automated testing pipelines that reduced regressions and improved system reliability.`,
+    technologies: [
+      "Backend Development",
+      "REST APIs",
+      "Python",
+      "Databases",
+      "Automated Testing",
+      "Git",
+      "Agile",
+      "Code Review",
+    ],
+  },
+
+  {
+    year: "2023 - 2025",
+    role: "Freelance Full-Stack Developer",
+    company: "Independent Contracts",
+    description: `Delivered end-to-end software solutions for international and local clients across e-commerce, fintech, and healthcare. Built booking platforms for UK-based beauty professionals and a creator portfolio platform, while also developing mobile products for fintech and healthcare clients. Built 15 screens and integrated 20+ APIs for an NDA-protected Flutter fintech loan application, implementing KYC and outbound payment workflows with Smile ID and Paystack, and built production-ready Flutter healthcare features from Figma designs with backend API integration.`,
+    technologies: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Flutter",
+      "Dart",
+      "Python",
+      "REST APIs",
+      "Paystack",
+      "Smile ID",
+      "Figma",
+      "TailwindCSS",
+    ],
+  },
 ];
+
 
 export const PROJECTS = [
   {
