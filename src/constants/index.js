@@ -12,13 +12,21 @@ import project11 from "../assets/projects/project-11.jpg"
 
 
 
-export const HERO_CONTENT = `Full-Stack Engineer who turns ideas into production products across fintech, e-commerce, logistics, mobile, and AI. I work across backend, frontend, and cross-platform mobile, with a strong focus on building reliable APIs, AI-powered features, and end-to-end products. I’ve worked in teams, led sprints, and built products from zero to live users, including HireJourney, an AI career platform with 40+ APIs, LLM integrations, a Chrome extension, and dual payment infrastructure. I also build AI agents and production AI systems that orchestrate multiple LLMs such as Claude, GPT, and Gemini for real-world tasks including resume analysis, job-fit evaluation, and trading-signal analysis. I use AI throughout my development workflow to research, implement, debug, and iterate faster while still understanding, testing, and taking ownership of what I ship. 18, based in Lagos, and open to remote roles and relocation worldwide.`;
-export const ABOUT_TEXT = `I started writing code at 15 and began freelancing for clients in the UK before I had my first formal engineering role. Since then, I’ve worked across fintech, healthcare, e-commerce, logistics, mobile, and AI, building both as part of teams and independently.
+export const HERO_CONTENT = `Full-Stack Software Engineer building production web apps, backend APIs, cross-platform mobile products, and applied AI systems across fintech, logistics, and e-commerce.`;
 
-The project I’m most proud of is HireJourney, an AI career platform I built and operate from scratch. I own the entire product as a solo engineer, from the React frontend and 40+ production APIs to the AI systems, payments, Chrome extension, and infrastructure. It has processed 1,000+ resumes and generated 1,500+ ATS reports. I also built Aria, a personalized AI career agent that combines a user’s resume, job-fit results, interview history, applications, and ongoing activity to provide guidance that becomes more relevant over time. Beyond the core platform, I built a Chrome extension that connects job listings from 5+ job boards to the analysis workflow and dual payment infrastructure for local and international users.
+export const ABOUT_PARAGRAPHS = [
+  `I started writing code at 15 and took on my first UK freelance clients before stepping into a formal engineering role. Since then, I've shipped production software across fintech, logistics, healthcare, e-commerce, and applied AI—both inside engineering teams and as a solo builder.`,
+  `As the founder and solo engineer behind HireJourney, I designed and operate an AI career platform spanning a React frontend, 40+ FastAPI endpoints, dual local/international payments, a Chrome extension across 5+ job boards, and Aria—a personalized career agent. To date, it has processed 1,000+ resumes and generated 1,500+ ATS reports.`,
+  `More recently, I engineered FlameTrack, an enterprise LPG distribution and fleet operations OS built with Java 21, Spring Boot, Next.js, and PostgreSQL—enforcing pessimistic locking, real-time SSE sync, geofenced attendance, and 5 role-scoped workspaces.`,
+];
 
-I’ve also built AI agents, mobile applications, e-commerce platforms, and backend systems for real-world use cases. I use AI throughout my development workflow to research, implement, debug, and iterate faster while still understanding, testing, and taking ownership of what I ship. Whether I’m working in a team or building independently, I care about taking an idea all the way to something real that people can use.
-`;
+export const ABOUT_HIGHLIGHTS = [
+  { value: "1,000+", label: "Resumes processed on HireJourney" },
+  { value: "40+", label: "Production APIs shipped & operated" },
+  { value: "5 Roles", label: "Real-time workspaces in FlameTrack" },
+];
+
+export const ABOUT_TEXT = ABOUT_PARAGRAPHS.join("\n\n");
 export const EXPERIENCES = [
   {
     year: "August 2026 - Present",
@@ -138,6 +146,126 @@ export const EXPERIENCES = [
 
 
 export const PROJECTS = [
+  {
+    title: "FlameTrack — LPG Distribution & Fleet Operations OS",
+    tagline: "Every KG. Every Naira. Accounted for.",
+    projectType: "Full-Stack Enterprise Operations & Logistics Web Application",
+    image: null,
+    liveDemo: "https://lpg-frontend.fly.dev",
+    demoNote: "Includes 1-click demo login for all 5 roles (no sign-up needed).",
+    github: "",
+    postman: "",
+    description:
+      "Multi-branch downstream LPG distribution management platform tracking gas inventory in kilograms (kg), revenue in Naira (₦), staff accountability, and three-wheeler (Keke) fleet deliveries in real time across bulk gas plants and retail outlets.",
+    groupedTechnologies: [
+      {
+        category: "Frontend",
+        items: ["Next.js 16.4.6", "React 19.3", "TypeScript 5", "Tailwind CSS 3.4"],
+      },
+      {
+        category: "Backend",
+        items: [
+          "Java 21",
+          "Spring Boot 4.1.2",
+          "Spring Security",
+          "Spring Data JPA / Hibernate",
+          "Spring Validation",
+          "Spring Boot Actuator",
+          "Lombok",
+        ],
+      },
+      {
+        category: "Database & Storage",
+        items: ["PostgreSQL (Neon)", "S3-compatible Storage (Neon Bucket)"],
+      },
+      {
+        category: "Security & Real-Time",
+        items: [
+          "JWT (jjwt 0.12.6)",
+          "Server-Sent Events (SSE)",
+          "Springdoc OpenAPI / Swagger UI",
+        ],
+      },
+      {
+        category: "Testing & Infrastructure",
+        items: ["JUnit 5", "Mockito", "Spring MockMvc", "Docker", "Fly.io"],
+      },
+    ],
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Java 21",
+      "Spring Boot",
+      "Spring Security",
+      "PostgreSQL",
+      "SSE",
+      "Docker",
+      "Fly.io",
+    ],
+    caseStudy: {
+      overview:
+        "FlameTrack eliminates stock leakage, unverified deliveries, and fragmented spreadsheet tracking across bulk gas plants, internal retail outlets, and Keke delivery fleets by enforcing role-based approvals, photo-proof verification, GPS-geofenced staff clock-ins, atomic stock deductions, and an immutable audit vault.",
+      roles: [
+        {
+          name: "Super Admin (Owner)",
+          summary:
+            "Network-wide KPIs, multi-tier pricing (Walk-In, Wholesale/External Trader, Internal Retail per kg), pending verification queues, multi-branch Plant/Retail/Keke GPS geofence management, instant App-Wide Access Revocation, and full Audit Vault filtering.",
+        },
+        {
+          name: "Operations Manager",
+          summary:
+            "Operational KPIs, plant and retail oversight, staff onboarding & branch transfers, attendance tracking, issue resolution, and audit monitoring strictly scoped below Super Admin privileges.",
+        },
+        {
+          name: "Plant Manager",
+          summary:
+            "Plant POS sales recording (Cash, POS, Bank Transfer, Credit/Partial), bulk tanker refill confirmation with photo proof, dispatching approved retail refills onto assigned Keke vehicles with exact weighed kg loaded, and geofenced shift clock-in/out.",
+        },
+        {
+          name: "Retail Attendant",
+          summary:
+            "Retail consumer POS sales, live stock health monitoring (HEALTHY, REFILL_SOON, EMPTY), urgent refill requests with automatic soft-stock warnings, Keke delivery confirmation with image proof, and geofenced attendance.",
+        },
+        {
+          name: "Keke Driver",
+          summary:
+            "Dedicated logistics dashboard showing assigned Keke vehicle and active trip stages (DISPATCHED → IN_TRANSIT → DELIVERED → COMPLETED) for pickup, retail drop-off, and plant return tracking.",
+        },
+      ],
+      highlights: [
+        {
+          title: "Concurrency & Data Integrity",
+          detail:
+            "Pessimistic row locking (LockModeType.PESSIMISTIC_WRITE), atomic conditional stock decrements (decrementStockIfSufficient), and unique clientTransactionId keys prevent negative inventory and duplicate sales records.",
+        },
+        {
+          title: "Fine-Grained Security Enforcement",
+          detail:
+            "Custom Spring Security AccessRevocationFilter plus tokenVersion checks let Super Admins instantly freeze any staff or Operations Manager account—allowing login only to view the lock reason while blocking all operational APIs and SSE streams (403 Forbidden).",
+        },
+        {
+          title: "Real-Time Multi-Role Sync",
+          detail:
+            "Server-Sent Events (SSE) stream (/api/v1/events/stream) automatically syncs approvals, dispatches, sales, and status changes across open dashboards.",
+        },
+        {
+          title: "Geofenced Attendance",
+          detail:
+            "Haversine distance checks against branch GPS coordinates (Africa/Lagos schedule & grace-minute evaluation) with monthly attendance calendar visualization.",
+        },
+      ],
+      demoAccounts: [
+        { role: "Super Admin (Owner)", email: "superadmin@flametrack.demo" },
+        { role: "Operations Manager", email: "ops@flametrack.demo" },
+        { role: "Plant Manager", email: "plant@flametrack.demo" },
+        { role: "Retail Attendant", email: "retail@flametrack.demo" },
+        { role: "Keke Driver", email: "driver@flametrack.demo" },
+      ],
+      demoPassword: "Demo@2026",
+    },
+  },
   {
     title: "Crypto Signal Bot",
     image: project10,
