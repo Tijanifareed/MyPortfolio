@@ -15,9 +15,9 @@ import project11 from "../assets/projects/project-11.jpg"
 export const HERO_CONTENT = `Full-Stack Software Engineer building production web apps, backend APIs, cross-platform mobile products, and applied AI systems across fintech, logistics, and e-commerce.`;
 
 export const ABOUT_PARAGRAPHS = [
-  `I started writing code at 15 and took on my first UK freelance clients before stepping into a formal engineering role. Since then, I've shipped production software across fintech, logistics, healthcare, e-commerce, and applied AI—both inside engineering teams and as a solo builder.`,
-  `As the founder and solo engineer behind HireJourney, I designed and operate an AI career platform spanning a React frontend, 40+ FastAPI endpoints, dual local/international payments, a Chrome extension across 5+ job boards, and Aria—a personalized career agent. To date, it has processed 1,000+ resumes and generated 1,500+ ATS reports.`,
-  `More recently, I engineered FlameTrack, an enterprise LPG distribution and fleet operations OS built with Java 21, Spring Boot, Next.js, and PostgreSQL—enforcing pessimistic locking, real-time SSE sync, geofenced attendance, and 5 role-scoped workspaces.`,
+  `I started writing code at 15 and took on my first UK freelance clients before stepping into a formal engineering role. Since then, I've shipped production software across fintech, logistics, healthcare, e-commerce, and applied AI, both inside engineering teams and as a solo builder.`,
+  `As the founder and solo engineer behind HireJourney, I designed and operate an AI career platform spanning a React frontend, 40+ FastAPI endpoints, dual local/international payments, a Chrome extension across 5+ job boards, and Aria, a personalized career agent. To date, it has processed 1,000+ resumes and generated 1,500+ ATS reports.`,
+  `More recently, I engineered FlameTrack, an enterprise LPG distribution and fleet operations OS built with Java 21, Spring Boot, Next.js, and PostgreSQL, enforcing pessimistic locking, real-time SSE sync, geofenced attendance, and 5 role-scoped workspaces.`,
 ];
 
 export const ABOUT_HIGHLIGHTS = [
@@ -147,7 +147,7 @@ export const EXPERIENCES = [
 
 export const PROJECTS = [
   {
-    title: "FlameTrack — LPG Distribution & Fleet Operations OS",
+    title: "FlameTrack: LPG Distribution & Fleet Operations OS",
     tagline: "Every KG. Every Naira. Accounted for.",
     projectType: "Full-Stack Enterprise Operations & Logistics Web Application",
     image: null,
@@ -243,7 +243,7 @@ export const PROJECTS = [
         {
           title: "Fine-Grained Security Enforcement",
           detail:
-            "Custom Spring Security AccessRevocationFilter plus tokenVersion checks let Super Admins instantly freeze any staff or Operations Manager account—allowing login only to view the lock reason while blocking all operational APIs and SSE streams (403 Forbidden).",
+            "Custom Spring Security AccessRevocationFilter plus tokenVersion checks let Super Admins instantly freeze any staff or Operations Manager account, allowing login only to view the lock reason while blocking all operational APIs and SSE streams (403 Forbidden).",
         },
         {
           title: "Real-Time Multi-Role Sync",
