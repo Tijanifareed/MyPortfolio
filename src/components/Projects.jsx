@@ -148,6 +148,16 @@ const Projects = () => {
                     Live Demo <FiExternalLink />
                   </a>
                 )}
+                {featuredProject.swaggerUrl && (
+                  <a
+                    href={featuredProject.swaggerUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-4 py-2 text-xs font-medium text-emerald-300 transition hover:border-emerald-400/70 hover:bg-emerald-500/20"
+                  >
+                    Swagger API Docs <FiExternalLink />
+                  </a>
+                )}
                 {featuredProject.caseStudy && (
                   <button
                     type="button"
@@ -404,16 +414,28 @@ const Projects = () => {
                 )}
               </div>
 
-              {selectedProject.liveDemo && (
-                <div className="mt-6 flex justify-end border-t border-zinc-800 pt-4">
-                  <a
-                    href={selectedProject.liveDemo}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-zinc-950 transition hover:bg-zinc-200"
-                  >
-                    Open Live Demo <FiExternalLink />
-                  </a>
+              {(selectedProject.liveDemo || selectedProject.swaggerUrl) && (
+                <div className="mt-6 flex flex-wrap justify-end gap-3 border-t border-zinc-800 pt-4">
+                  {selectedProject.swaggerUrl && (
+                    <a
+                      href={selectedProject.swaggerUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-4 py-2 text-sm font-medium text-emerald-300 transition hover:border-emerald-400/70 hover:bg-emerald-500/20"
+                    >
+                      Swagger API Docs <FiExternalLink />
+                    </a>
+                  )}
+                  {selectedProject.liveDemo && (
+                    <a
+                      href={selectedProject.liveDemo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-zinc-950 transition hover:bg-zinc-200"
+                    >
+                      Open Live Demo <FiExternalLink />
+                    </a>
+                  )}
                 </div>
               )}
             </motion.div>

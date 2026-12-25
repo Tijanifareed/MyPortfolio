@@ -152,6 +152,7 @@ export const PROJECTS = [
     projectType: "Full-Stack Enterprise Operations & Logistics Web Application",
     image: null,
     liveDemo: "https://lpg-frontend.fly.dev",
+    swaggerUrl: "https://lpg-distribution-api.fly.dev/swagger-ui/index.html#",
     demoNote: "Includes 1-click demo login for all 5 roles (no sign-up needed).",
     github: "",
     postman: "",
